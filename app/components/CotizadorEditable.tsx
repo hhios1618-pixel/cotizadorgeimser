@@ -352,11 +352,11 @@ export default function CotizadorEditable() {
             Geimser
           </span>
           <h1 className="displayTitle leading-tight text-[#1A1A1A]">
-            Cotizador corporativo premium
+            Cotizador corporativo Geimser
           </h1>
           <p className="max-w-3xl text-sm text-[#4B5563] md:text-base">
-            Diseñado para directorios ejecutivos: simula escenarios financieros, compara partners y
-            controla márgenes en tiempo real con resultados permanentes.
+            Referencias estimadas: valida montos finales con el equipo comercial y considera ajustes
+            contractuales, tributarios y de tipo de cambio antes de emitir una propuesta formal.
           </p>
         </header>
 
